@@ -1,0 +1,32 @@
+{
+  "name": "@daniels-project-space/platform-agents",
+  "version": "0.1.0",
+  "description": "Mastra agent runtime for the daniels-project-space platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "start": "mastra start",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.74",
+    "@mastra/core": "^1.31.0",
+    "@mastra/deployer-vercel": "^1.1.24",
+    "@mastra/libsql": "^1.9.1",
+    "@mastra/loggers": "^1.1.1",
+    "@mastra/memory": "^1.17.4",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "mastra": "^1.7.3",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  },
+  "type": "module",
+  "private": true
+}
